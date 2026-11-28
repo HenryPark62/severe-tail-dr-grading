@@ -1,0 +1,17 @@
+# Package versions used for the experiments of the article (Python 3.12.10, Windows 11, NVIDIA RTX 5070 Ti, CUDA 12.8 wheels).
+# torch: recorded in the config.json of every training run (torch_version = 2.11.0+cu128).
+# All other versions: those installed in the interpreter that ran the experiments. They were installed before the
+# first experiment (openpyxl, used only by scripts/build_deepdrid_labels.py, before the DeepDRiD labels were built)
+# and were not changed afterwards. They were not recorded per run.
+# On Linux or another CUDA version, install the matching torch/torchvision 2.11.0 / 0.26.0 build from pytorch.org.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+numpy==2.4.4
+scipy==1.15.3
+scikit-learn==1.9.0
+pandas==3.0.3
+matplotlib==3.10.9
+pillow==12.2.0
+mpmath==1.3.0
+openpyxl==3.1.5

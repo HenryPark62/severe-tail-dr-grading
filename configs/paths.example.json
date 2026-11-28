@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy to configs/paths.json and edit. Environment variables STDR_DATA_ROOT, STDR_IDRID_SOURCE and STDR_DEEPDRID_SOURCE override these values. Use forward slashes.",
+  "data_root": "/path/to/data",
+  "idrid_grading_source": "/path/to/IDRiD/B. Disease Grading",
+  "deepdrid_source": "/path/to/DeepDRiD"
+}

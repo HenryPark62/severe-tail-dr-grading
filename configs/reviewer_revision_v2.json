@@ -1,0 +1,36 @@
+{
+  "protocol_name": "reviewer_revision_v2",
+  "tuning_seeds": [101, 202, 303],
+  "confirmation_seeds": [7, 42, 123, 2024, 2025, 31415, 27182, 16180, 86753, 99991],
+  "tail_lambdas": [1.0, 2.0, 5.0, 10.0],
+  "emd_lambdas": [0.25, 0.5, 1.0, 2.0],
+  "mae_noninferiority_margin": 0.01,
+  "confirmation_methods": [
+    "mixed_ce",
+    "tail_only",
+    "ce_squared_emd",
+    "cdw_ce",
+    "balanced_softmax",
+    "weighted_focal"
+  ],
+  "exploratory_datasets": ["messidor2", "idrid", "ddr"],
+  "training": {
+    "backbone": "convnext_tiny",
+    "pretrained": true,
+    "image_size": 224,
+    "resolutions": [112, 168, 224],
+    "batch_size": 16,
+    "epochs": 30,
+    "learning_rate": 0.00005,
+    "num_workers": 0,
+    "checkpoint_selection": "internal_mae"
+  },
+  "clinical": {
+    "severe_threshold": 2,
+    "referable_grade_threshold": 2
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "random_seed": 20261010
+  }
+}

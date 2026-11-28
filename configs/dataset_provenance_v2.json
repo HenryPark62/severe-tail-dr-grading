@@ -1,0 +1,82 @@
+{
+  "datasets": [
+    {
+      "name": "aptos_train",
+      "role": "development_train",
+      "csv": "${DATA_ROOT}/APTOS/train_1.csv",
+      "image_dir": "${DATA_ROOT}/APTOS/train_images",
+      "id_column": "id_code",
+      "label_column": "diagnosis",
+      "append_ext": ".png",
+      "source_url": "https://www.kaggle.com/c/aptos2019-blindness-detection",
+      "citation": "APTOS 2019 Blindness Detection",
+      "license": "Follow the provider terms",
+      "download_date": "record-before-submission",
+      "label_provenance": "APTOS competition diagnosis field",
+      "exclusion_rule": "Existing project split"
+    },
+    {
+      "name": "aptos_valid",
+      "role": "development_validation",
+      "csv": "${DATA_ROOT}/APTOS/valid.csv",
+      "image_dir": "${DATA_ROOT}/APTOS/val_images",
+      "id_column": "id_code",
+      "label_column": "diagnosis",
+      "append_ext": ".png",
+      "source_url": "https://www.kaggle.com/c/aptos2019-blindness-detection",
+      "citation": "APTOS 2019 Blindness Detection",
+      "license": "Follow the provider terms",
+      "download_date": "record-before-submission",
+      "label_provenance": "APTOS competition diagnosis field",
+      "exclusion_rule": "Existing project split"
+    },
+    {
+      "name": "messidor2",
+      "role": "exploratory_external",
+      "previously_seen": true,
+      "csv": "${DATA_ROOT}/messidor-2/messidor_data.csv",
+      "image_dir": "${DATA_ROOT}/messidor-2/messidor-2/preprocess",
+      "id_column": "id_code",
+      "label_column": "diagnosis",
+      "append_ext": null,
+      "source_url": "https://www.adcis.net/en/third-party/messidor2/",
+      "citation": "ADCIS Messidor-2 dataset page; Decenciere et al., Image Analysis and Stereology 2014. Five-grade label source remains unverified.",
+      "license": "Research and educational use without charge; copying, redistribution, and unauthorized commercial use prohibited (ADCIS Messidor-2 page, accessed 2026-10-12)",
+      "download_date": "record-before-submission",
+      "label_provenance": "Document the upstream source of messidor_data.csv five-grade labels",
+      "exclusion_rule": "Document the four images in the 1748-image official release not represented in the 1744-row study CSV"
+    },
+    {
+      "name": "idrid",
+      "role": "exploratory_external",
+      "previously_seen": true,
+      "csv": "${DATA_ROOT}/IDRiD/idrid_labels.csv",
+      "image_dir": "${DATA_ROOT}/IDRiD/Imagenes",
+      "id_column": "id_code",
+      "label_column": "diagnosis",
+      "append_ext": ".jpg",
+      "source_url": "https://idrid.grand-challenge.org/",
+      "citation": "Porwal et al., Medical Image Analysis 2020",
+      "license": "Follow the provider terms",
+      "download_date": "record-before-submission",
+      "label_provenance": "IDRiD disease-grading labels",
+      "exclusion_rule": "No runtime relabeling"
+    },
+    {
+      "name": "ddr",
+      "role": "exploratory_external",
+      "previously_seen": true,
+      "csv": "${DATA_ROOT}/DDR/DR_grading.csv",
+      "image_dir": "${DATA_ROOT}/DDR/DR_grading/DR_grading",
+      "id_column": "id_code",
+      "label_column": "diagnosis",
+      "append_ext": null,
+      "source_url": "https://github.com/nkicsl/DDR-dataset",
+      "citation": "Li et al., Information Sciences 2019",
+      "license": "Follow the provider terms",
+      "download_date": "record-before-submission",
+      "label_provenance": "DDR grading labels",
+      "exclusion_rule": "Document the exact grading subset"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Keep the bytes of the locked protocol documents unchanged (their SHA-256 is recorded in the locked stages).
+docs/advisor_experiments_protocol_20261027.md -text
+docs/ordinal_comparator_protocol.md -text

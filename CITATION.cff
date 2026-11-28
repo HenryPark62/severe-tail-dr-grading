@@ -1,0 +1,42 @@
+# PLACEHOLDERS: the repository URL (repository-code) before the release; the article DOI
+# (preferred-citation: doi) after publication. Optionally add date-released: YYYY-MM-DD.
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Severe-Tail Risk Regularization for Diabetic Retinopathy Grading: Population Analysis and External Validation"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/OWNER/REPOSITORY"
+authors:
+  - family-names: Park
+    given-names: Woojin
+  - family-names: Park
+    given-names: Juheon
+  - family-names: Han
+    given-names: Jongseung
+  - family-names: Mir
+    given-names: Bilal Ahmad
+  - family-names: Lee
+    given-names: Seung-Won
+keywords:
+  - diabetic retinopathy
+  - ordinal classification
+  - loss function
+  - severe-error risk
+  - external validation
+preferred-citation:
+  type: article
+  title: "Severe-Tail Risk Regularization for Diabetic Retinopathy Grading: Population Analysis and External Validation"
+  authors:
+    - family-names: Park
+      given-names: Woojin
+    - family-names: Park
+      given-names: Juheon
+    - family-names: Han
+      given-names: Jongseung
+    - family-names: Mir
+      given-names: Bilal Ahmad
+    - family-names: Lee
+      given-names: Seung-Won
+  journal: "Frontiers in Endocrinology"
+  doi: "10.3389/fendo.XXXX.XXXXXXX"
